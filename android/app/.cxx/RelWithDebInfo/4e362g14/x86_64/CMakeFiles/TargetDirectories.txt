@@ -1,0 +1,2 @@
+/Users/nindaafiana/Desktop/Pemograman Mobile/project_marketku 2/android/app/.cxx/RelWithDebInfo/4e362g14/x86_64/CMakeFiles/edit_cache.dir
+/Users/nindaafiana/Desktop/Pemograman Mobile/project_marketku 2/android/app/.cxx/RelWithDebInfo/4e362g14/x86_64/CMakeFiles/rebuild_cache.dir
